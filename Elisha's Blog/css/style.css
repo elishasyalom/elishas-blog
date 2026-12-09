@@ -1,0 +1,383 @@
+
+/* ===== WARNA UTAMA ===== */
+:root {
+    --blue-light: #EAF4FF;
+    --blue-soft: #C6E2FF;
+    --blue-main: #477FB8;
+    --blue-dark: #243F60;
+    --white: #FFFFFF;
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--blue-light);
+    color: var(--blue-dark);
+    line-height: 1.7;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: var(--white);
+    box-shadow: 0 2px 12px rgba(36, 63, 96, 0.07);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--blue-main);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--blue-dark);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue-main);
+}
+
+/* ===== HALAMAN UTAMA ===== */
+.hero {
+    min-height: calc(100vh - 155px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 8%;
+    background: linear-gradient(
+        135deg,
+        #EAF4FF 0%,
+        #C6E2FF 100%
+    );
+}
+
+.hero-content {
+    max-width: 700px;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--blue-main);
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 60px);
+    color: var(--blue-dark);
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 17px;
+    color: #526C88;
+    margin-bottom: 35px;
+}
+
+/* ===== TOMBOL ===== */
+.btn {
+    display: inline-block;
+    background-color: var(--blue-main);
+    color: var(--white);
+    padding: 13px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: var(--white);
+    text-align: center;
+    padding: 20px;
+    color: #647D98;
+    font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 50px 24px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+}
+
+
+/* ===== HALAMAN TENTANG SAYA ===== */
+.about-page {
+    min-height: calc(100vh - 155px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 8%;
+    background: linear-gradient(
+        135deg,
+        #EAF4FF 0%,
+        #D5E9FF 100%
+    );
+}
+
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    max-width: 1000px;
+    width: 100%;
+    padding: 55px;
+    background: #FFFFFF;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(36, 63, 96, 0.08);
+}
+
+.profile-photo {
+    flex-shrink: 0;
+}
+
+.profile-photo img {
+    width: 230px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 16px;
+    background-color: #C6E2FF;
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-info h1 {
+    font-size: 36px;
+    color: #243F60;
+    margin-bottom: 18px;
+}
+
+.about-description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #526C88;
+    margin-bottom: 24px;
+}
+
+.profile-details {
+    background: #F1F7FF;
+    border-left: 4px solid #477FB8;
+    padding: 20px 24px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+
+.profile-details p {
+    margin-bottom: 8px;
+    color: #243F60;
+    font-size: 15px;
+}
+
+.profile-details p:last-child {
+    margin-bottom: 0;
+}
+
+/* ===== RESPONSIVE HALAMAN PROFIL ===== */
+@media (max-width: 768px) {
+    .about-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 22px;
+        gap: 30px;
+    }
+
+    .profile-photo img {
+        width: 180px;
+        height: 220px;
+    }
+
+    .profile-info h1 {
+        font-size: 30px;
+    }
+
+    .profile-details {
+        text-align: left;
+    }
+}
+
+
+/* ====================================
+   HALAMAN TUGAS KULIAH
+==================================== */
+
+.assignments-page {
+    min-height: calc(100vh - 155px);
+    padding: 70px 8%;
+    background: linear-gradient(
+        135deg,
+        #EAF4FF,
+        #D5E9FF
+    );
+}
+
+/* JUDUL HALAMAN */
+.assignments-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.assignments-header .subtitle {
+    color: #477FB8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.assignments-header h1 {
+    color: #243F60;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.assignments-header p:not(.subtitle) {
+    color: #526C88;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* KARTU TUGAS 2 KOLOM */
+.assignments-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* DESAIN KARTU */
+.assignment-card {
+    background: #FFFFFF;
+    border: 1px solid #D7E7F7;
+    border-radius: 18px;
+    padding: 35px;
+
+    box-shadow: 0 8px 25px
+        rgba(36, 63, 96, 0.07);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    transition: 0.3s ease;
+}
+
+.assignment-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px
+        rgba(36, 63, 96, 0.13);
+}
+
+/* LABEL NOMOR */
+.assignment-number {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #EAF4FF;
+    color: #477FB8;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+/* JUDUL KARTU */
+.assignment-card h2 {
+    color: #243F60;
+    font-size: 23px;
+    margin-bottom: 14px;
+}
+
+/* DESKRIPSI */
+.assignment-card p {
+    color: #526C88;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+/* TOMBOL */
+.assignment-btn {
+    display: inline-block;
+    background: #477FB8;
+    color: #FFFFFF;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 10px;
+
+    transition: 0.3s ease;
+}
+
+.assignment-btn:hover {
+    background: #243F60;
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px) {
+    .assignments-page {
+        padding: 50px 22px;
+    }
+
+    .assignments-header h1 {
+        font-size: 30px;
+    }
+
+    .assignments-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .assignment-card {
+        padding: 28px;
+    }
+}
